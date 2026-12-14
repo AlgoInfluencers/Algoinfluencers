@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "AlgoInfluencers - AI-Powered Influence Analytics",
-  description: "Study how information spreads through social networks and predict viral content.",
+  title: "AlgoInfluencers · Influence Research Lab",
+  description: "Compare stance labels and simulate how narratives spread through social networks.",
 };
 
 export default function RootLayout({
