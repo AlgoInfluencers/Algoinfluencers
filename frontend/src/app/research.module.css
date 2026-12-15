@@ -20,8 +20,8 @@
 .header, .main { max-width: 1200px; margin: 0 auto; width: min(100% - 64px, 1200px); }
 .header { min-height: 72px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .brand, .header nav a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 9px; }
-.brand { font-size: 17px; font-weight: 750; }
-.brand span { color: var(--accent); display: inline-flex; }
+.brand { width: min(42vw, 196px); }
+.brand img { display: block; width: 100%; height: auto; }
 .header nav { display: flex; gap: 25px; color: var(--muted); font-size: 14px; }
 .header nav a:hover { color: var(--ink); }
 .intro { display: grid; grid-template-columns: 1fr minmax(260px, 340px); gap: 48px; align-items: end; padding: 64px 0 52px; }
