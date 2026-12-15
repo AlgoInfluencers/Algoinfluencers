@@ -3,6 +3,8 @@
 import { Activity, Share2, TrendingUp, Users } from "lucide-react";
 import { useState, Suspense } from "react";
 import dynamic from 'next/dynamic';
+import Image from "next/image";
+import Link from "next/link";
 import styles from "../page.module.css";
 import SimulationPanel from "@/components/SimulationPanel";
 import ViralPrediction from "@/components/ViralPrediction";
@@ -25,10 +27,9 @@ export default function Home() {
     <div className="app-container">
       {/* Sidebar Navigation */}
       <aside className={styles.sidebar}>
-        <div className={styles.sidebarLogo}>
-          <Share2 className={styles.logoIcon} />
-          <h2>AlgoInfluencers</h2>
-        </div>
+        <Link href="/" className={styles.sidebarLogo} aria-label="AlgoInfluencers home">
+          <Image src="/algoinfluencers-logo.webp" alt="" width={660} height={115} sizes="180px" />
+        </Link>
 
         <nav className={styles.navLinks}>
           <button

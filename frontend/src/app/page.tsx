@@ -1,7 +1,8 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import { Activity, ArrowDownToLine, ArrowUpRight, FlaskConical, GitBranch, Image as ImageIcon, Network, RotateCcw, Upload } from 'lucide-react';
+import Image from 'next/image';
+import { Activity, ArrowDownToLine, ArrowUpRight, FlaskConical, GitBranch, Image as ImageIcon, RotateCcw, Upload } from 'lucide-react';
 import { compare, demo, parseScenario, stances, trialCount, type Model } from '@/lib/research';
 import styles from './research.module.css';
 
@@ -85,7 +86,9 @@ export default function ResearchLab() {
   return (
     <div className={styles.shell}>
       <header className={styles.header}>
-        <a className={styles.brand} href="#" aria-label="AlgoInfluencers home"><span><Network size={22} /></span> AlgoInfluencers</a>
+        <a className={styles.brand} href="/" aria-label="AlgoInfluencers home">
+          <Image src="/algoinfluencers-logo.webp" alt="" width={660} height={115} sizes="(max-width: 750px) 42vw, 196px" />
+        </a>
         <nav aria-label="Main navigation">
           <a href="#experiment">Experiment</a>
           <a href="#method">Method</a>

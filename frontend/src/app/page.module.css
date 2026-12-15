@@ -19,15 +19,17 @@
 
 .sidebarLogo {
     display: flex;
-    align-items: center;
-    gap: var(--spacing-sm);
+    width: min(100%, 204px);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+    background: #fffefa;
     margin-bottom: var(--spacing-xl);
 }
 
-.logoIcon {
-    color: var(--accent-primary);
-    width: 28px;
-    height: 28px;
+.sidebarLogo img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .navLinks {
