@@ -6,7 +6,7 @@ import { compare, demo, parseScenario, stances, trialCount, type Model } from '@
 import styles from './research.module.css';
 
 const series = ['Full network', 'Flagged removed', 'Matched control'];
-const colors = ['var(--accent)', 'var(--scenario-flagged)', 'var(--accent-violet)'];
+const colors = ['var(--accent)', 'var(--scenario-flagged)', 'var(--scenario-control)'];
 
 function save(name: string, value: string, type: string) {
   const url = URL.createObjectURL(new Blob([value], { type }));
