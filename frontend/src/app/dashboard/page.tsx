@@ -27,8 +27,8 @@ export default function Home() {
     <div className="app-container">
       {/* Sidebar Navigation */}
       <aside className={styles.sidebar}>
-        <Link href="/" className={styles.sidebarLogo} aria-label="AlgoInfluencers home">
-          <Image src="/algoinfluencers-logo.webp" alt="" width={660} height={115} sizes="180px" />
+        <Link href="/" className={styles.sidebarLogo} aria-label="SignalCascade home">
+          <Image src="/signalcascade-logo.webp" alt="" width={660} height={141} sizes="180px" />
         </Link>
 
         <nav className={styles.navLinks}>

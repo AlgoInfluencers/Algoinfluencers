@@ -80,14 +80,14 @@ export default function ResearchLab() {
       csv.push([`"${safeId.replaceAll('"', '""')}"`, item.window, item.seed, item.text, item.multimodal,
         model, model === 'ic' ? probability : '', steps, trialCount, ...reach].join(','));
     }
-    save('algoinfluencers-results.csv', csv.join('\n'), 'text/csv');
+    save('signalcascade-results.csv', csv.join('\n'), 'text/csv');
   }
 
   return (
     <div className={styles.shell}>
       <header className={styles.header}>
-        <a className={styles.brand} href="/" aria-label="AlgoInfluencers home">
-          <Image src="/algoinfluencers-logo.webp" alt="" width={660} height={115} sizes="(max-width: 750px) 42vw, 196px" />
+        <a className={styles.brand} href="/" aria-label="SignalCascade home">
+          <Image src="/signalcascade-logo.webp" alt="" width={660} height={141} sizes="196px" />
         </a>
         <nav aria-label="Main navigation">
           <a href="#experiment">Experiment</a>
@@ -198,7 +198,7 @@ export default function ResearchLab() {
         <section className={styles.method} id="method">
           <div><p className={styles.label}>METHOD</p><h2>How to read this experiment</h2></div>
           <p>Each run keeps the seed and random draws fixed across scenarios. The control excludes the same number of unflagged nodes, matched by closest total degree. The demo ships with authored stance labels and account flags. Imported datasets supply those fields directly. Results describe simulated reach under these settings.</p>
-          <button onClick={() => save('algoinfluencers-example.json', JSON.stringify(demo, null, 2), 'application/json')}><ArrowDownToLine size={16} /> Download dataset template</button>
+          <button onClick={() => save('signalcascade-example.json', JSON.stringify(demo, null, 2), 'application/json')}><ArrowDownToLine size={16} /> Download dataset template</button>
         </section>
       </main>
     </div>
