@@ -5,6 +5,14 @@ AI-powered Influence Propagation & Viral Content Prediction System
 A full‑stack analytics platform that models social networks as graphs, simulates information diffusion (Independent Cascade), and predicts virality using machine learning. Built with a high‑performance C++ graph engine, a Python FastAPI backend, and a Next.js dashboard.
 
 
+## Research Lab
+
+The Next.js homepage compares simulated reach for a full network, a network with flagged accounts removed, and a control with the same number of unflagged accounts matched by degree. It shows how switching between supplied text-only and text-plus-image stance labels changes the aggregation of those results.
+
+- The demo uses a synthetic directed graph and authored stance labels. Use **Download dataset template** for the import format, then **Import JSON** to work with your own network, account flags, and posts.
+- The web lab runs in the browser. It requires no API configuration on Vercel. Use `frontend` as the project root directory and the Next.js preset.
+- The legacy dashboard is available at `/dashboard`. It requires the FastAPI service, which runs locally by default or can be configured through `NEXT_PUBLIC_API_BASE_URL`.
+
 ## Highlights
 - C++17 Graph Engine: PageRank, Degree centrality, Independent Cascade simulation
 - Python FastAPI: Clean REST API surface for simulation, network analytics, and ML prediction
