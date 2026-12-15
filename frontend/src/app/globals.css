@@ -2,16 +2,16 @@
 
 :root {
   /* Color Palette */
-  --bg-primary: #0a0a0f;
-  --bg-secondary: #14141f;
-  --bg-panel: rgba(30, 30, 45, 0.7);
+  --bg-primary: #0d1428;
+  --bg-secondary: #16213d;
+  --bg-panel: rgba(22, 33, 61, 0.85);
   
-  --text-primary: #ffffff;
-  --text-secondary: #a0a0b0;
+  --text-primary: #f1f6ff;
+  --text-secondary: #a9b9d7;
   
   --accent-primary: #6d28d9;    /* Purple */
   --accent-secondary: #0ea5e9;  /* Blue */
-  --accent-glow: rgba(109, 40, 217, 0.5);
+  --accent-glow: rgba(112, 71, 224, 0.4);
   
   --success: #10b981;
   --warning: #f59e0b;
